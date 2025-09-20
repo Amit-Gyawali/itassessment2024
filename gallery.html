@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Nepal Adventure Tours</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Basic gallery styling */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .gallery a {
+      display: block;
+    }
+
+    .gallery img {
+      width: 200px; /* thumbnail size */
+      height: auto;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .welcome {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .welcome h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .welcome p {
+      font-size: 1.2em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Nepal Adventure Tours</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Gallery Section -->
+  <section class="welcome">
+    <h1>Photo Gallery</h1>
+    <p>Click the thumbnails to view larger images.</p>
+    <div class="gallery">
+      <a href="images/slider1.jpg" target="_blank">
+        <img src="images/thumb1.jpg" alt="Trekking in Nepal - Annapurna">
+      </a>
+      <a href="images/slider2.jpg" target="_blank">
+        <img src="images/thumb2.jpg" alt="Himalaya Mountain View">
+      </a>
+      <a href="images/slider3.jpg" target="_blank">
+        <img src="images/thumb3.jpg" alt="Pokhara Lakeside Adventure">
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 NepalTravel&Trekking | Address: Kathmandu, Nepal | 
+      <a href="mailto:HelloTravelNepal@gmail.com">Email Us</a>
+    </p>
+    <div class="footer-nav">
+      <a href="index.html">Home</a> | 
+      <a href="about.html">About</a> | 
+      <a href="gallery.html">Gallery</a> | 
+      <a href="services.html">Services</a> | 
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
